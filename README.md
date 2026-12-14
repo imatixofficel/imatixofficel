@@ -6,7 +6,7 @@
 
 <a href="https://github.com/imatixofficel/Matix-NET"><img src="./assets/project.svg" width="100%" alt="Matix-NET" /></a>
 
-<img src="https://raw.githubusercontent.com/imatixofficel/imatixofficel/output/snake.svg" width="100%" alt="مار مشارکت‌ها" />
+<img src="https://raw.githubusercontent.com/imatixofficel/imatixofficel/output/snake.svg" width="100%" alt=" " />
 
 <a href="https://t.me/imatix"><img src="./assets/telegram.svg" width="100%" alt="Telegram" /></a>
 
